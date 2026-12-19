@@ -138,6 +138,7 @@ default.python-sources = [
 lint.dependencies = [
   "mypy",
   "pyproject-fmt",
+  "pytest",         # needed for type-checking tests
   "ruff>=0.2.0",
   # tomli has to be installed because mypy has been told to simulate Python < 3.11
   "tomli >= 1.1.0",
