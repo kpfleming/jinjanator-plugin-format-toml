@@ -28,6 +28,13 @@ See https://github.com/kpfleming/jinjanator-plugin-format-toml/blob/main/.github
 
 <!-- towncrier release notes start -->
 
+## [26.3.1](https://github.com/kpfleming/jinjanator-plugin-format-toml/tree/26.3.1) - 2027-01-01
+
+### Fixes
+
+- Ensure that suffix and option-name parsing is done consistently.
+  
+
 ## [26.3.0](https://github.com/kpfleming/jinjanator-plugin-format-toml/tree/26.3.0) - 2026-10-13
 
 ### Additions
