@@ -11,7 +11,7 @@ from jinjanator_plugins import (
 
 class TOMLFormat:
     name = "toml"
-    suffixes: Iterable[str] | None = ".toml"
+    suffixes: Iterable[str] | None = (".toml",)
     option_names: Iterable[str] | None = None
 
     def __init__(self, options: Iterable[str] | None) -> None:
